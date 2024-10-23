@@ -3,7 +3,7 @@
 ## OBJ–01: Gestionar los proyectos
 
 **Descripción:**  
-Gestionar los proyectos que subieron los profesionales: publicar, actualizar, retirar, definir estado de disponibilidad, etc.
+Gestionar los proyectos que suben los profesionales: publicar, actualizar, retirar, definir estado de disponibilidad, etc.
 
 **Estabilidad:**  
 Alta
