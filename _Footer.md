@@ -3,7 +3,7 @@
 ## OBJ–01: Gestionar los proyectos
 
 **Descripción:**  
-Gestionar los proyectos que suben los profesionales: publicar, actualizar, retirar, definir estado de disponibilidad, etc.
+Gestionar los proyectos que suben los profesionales: publicar, actualizar, retirar, definir estado de disponibilidad.
 
 **Estabilidad:**  
 Alta
@@ -16,7 +16,7 @@ Ninguno
 ## OBJ–02: Gestionar los profesionales
 
 **Descripción:**  
-Gestionar a los profesionales en la plataforma descentralizada: dar de alta, dar de baja, modificar datos, validar por blockchain, crear perfiles, etc.
+Gestionar a los profesionales en la plataforma descentralizada: dar de alta, dar de baja, modificar datos, validar por blockchain, crear perfiles.
 
 **Estabilidad:**  
 Alta
