@@ -26,10 +26,10 @@ Ninguno
 
 ---
 
-## OBJ–03: Gestionar las transacciones
+## OBJ–03: Gestionar las empresas
 
 **Descripción:**  
-Gestionar las transacciones realizadas entre empresas y profesionales, incluyendo realizar pagos mediante contratos inteligentes, ejecutar criptomonedas o tokens, y verificar los pagos en blockchain.
+Gestionar las empresas realizadas entre empresas y profesionales, incluyendo realizar pagos mediante contratos inteligentes, ejecutar criptomonedas o tokens, y verificar los pagos en blockchain.
 
 **Estabilidad:**  
 Alta
