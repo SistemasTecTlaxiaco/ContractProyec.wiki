@@ -22,9 +22,7 @@
 
 --- 
 
-Este documento presenta la Especificación de Requerimientos de Software (ERS) detallada para la actividad asignada en la materia de Fundamentos de Ingeniería de Software, desarrollada en el Instituto Tecnológico de Tlaxiaco.---
-
-# Especificación de Requerimientos de Software (ERS) para la Plataforma de Venta de Proyectos Certificados
+# Especificación de Requerimientos de Software (ERS) para la Plataforma de ContractProyec
 
 ### 1. Introducción
 **Propósito:**  
