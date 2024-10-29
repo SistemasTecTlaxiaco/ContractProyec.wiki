@@ -17,10 +17,10 @@
 - Nancy Olivera Santiago  
 - Evelyn Santiago Victoria  
 - Edgar Axel Sandoval Hernández  
-
+---
 **Fecha:** Tlaxiaco, Oaxaca, 29 de octubre de 2024  
 
-# Especificación de Requerimientos de Software (ERS) para la Plataforma de ContractProyec
+# Especificación de Requerimientos de Software (ERS) para la Plataforma de ContractProyec ---
 
 ### 1. Introducción
 **Propósito:**  
