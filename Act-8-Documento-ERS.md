@@ -1,8 +1,6 @@
-Aquí tienes la portada en formato de **Especificación de Requerimientos de Software (ERS)**:
+#portada
 
 ---
-
-# Especificación de Requerimientos de Software (ERS)
 
 **Institución:** Tecnológico Nacional de México  
 **Instituto:** Instituto Tecnológico de Tlaxiaco  
