@@ -1,4 +1,30 @@
+Aquí tienes la portada en formato de **Especificación de Requerimientos de Software (ERS)**:
+
 ---
+
+# Especificación de Requerimientos de Software (ERS)
+
+**Institución:** Tecnológico Nacional de México  
+**Instituto:** Instituto Tecnológico de Tlaxiaco  
+
+**Programa Educativo:** Ingeniería en Sistemas Computacionales  
+
+**Asignatura:** Fundamentos de Ingeniería de Software  
+
+**Tema:** Actividad 8 - Documento ERS  
+
+**Semestre:** Quinto, Grupo BS  
+
+**Alumnos:**  
+- Nancy Olivera Santiago  
+- Evelyn Santiago Victoria  
+- Edgar Axel Sandoval Hernández  
+
+**Fecha:** Tlaxiaco, Oaxaca, 29 de octubre de 2024  
+
+--- 
+
+Este documento presenta la Especificación de Requerimientos de Software (ERS) detallada para la actividad asignada en la materia de Fundamentos de Ingeniería de Software, desarrollada en el Instituto Tecnológico de Tlaxiaco.---
 
 # Especificación de Requerimientos de Software (ERS) para la Plataforma de Venta de Proyectos Certificados
 
