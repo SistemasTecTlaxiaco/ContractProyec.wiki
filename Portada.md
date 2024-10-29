@@ -13,8 +13,10 @@ SEMESTRE: QUINTO BS
 
 ALUMNOS :
 
-	 Nancy Olivera Santiago 
-	Evelyn Santiago victoria 
+	 Nancy Olivera Santiago
+
+	Evelyn Santiago victoria
+
 	Edgar Axel Sandoval Hernández
 
 
