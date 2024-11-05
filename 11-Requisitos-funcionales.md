@@ -1,6 +1,12 @@
 1. **Formulario de Registro**
    - **RF-REG-01:** El sistema debe proporcionar un formulario de registro con los siguientes campos obligatorios:
      - Nombre completo
+     - Identificación
+     - País
+     - Estado
+     - Ciudad
+     - Comprobante de domicilio
+     - Cuenta bancaria 
      - Correo electrónico
      - Contraseña
      - Confirmación de contraseña
