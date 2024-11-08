@@ -1,9 +1,12 @@
-| Objetivo                                                                                          | Requisito(s) Relacionado(s)                                                                                                                                                   |
-|---------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. Permitir que profesionistas ofrezcan sus proyectos a empresas en un entorno seguro y confiable | - **RF-01**: Registro de vendedores y compradores<br> - **RF-04**: Publicación de proyecto<br> - **RNF-01**: Almacenamiento seguro de datos personales                         |
-| 2. Garantizar la autenticidad de los proyectos mediante una certificación                         | - **RF-05**: Certificación de proyecto<br> - **RNF-03**: Validación de integridad y autenticidad de proyectos                                                                  |
-| 3. Facilitar la compra de proyectos certificados a las empresas                                   | - **RF-06**: Búsqueda y visualización de proyectos<br> - **RF-07**: Adquisición de proyecto<br> - **RNF-05**: Disponibilidad de proyectos en la plataforma                     |
-| 4. Proveer una plataforma accesible para gestionar transacciones entre vendedores y compradores   | - **RF-08**: Gestión de transacciones<br> - **RF-02**: Inicio de sesión seguro<br> - **RNF-04**: Almacenamiento de historial de transacciones para cada usuario               |
-| 5. Permitir a los usuarios recuperar su cuenta en caso de olvidar su contraseña                   | - **RF-09**: Recuperación de contraseña<br> - **RNF-01**: Seguridad en recuperación de datos personales                                                                        |
-| 6. Permitir a los administradores gestionar los usuarios y sus proyectos                          | - **RF-10**: Gestión de usuarios<br> - **RF-05**: Certificación y validación de proyectos<br> - **RNF-02**: Restricción de acceso para roles de administrador y usuario final  |
-| 7. Garantizar la disponibilidad y escalabilidad del sistema                                       | - **RNF-06**: Respaldo y recuperación de datos<br> - **RNF-07**: Escalabilidad del sistema para manejo de grandes volúmenes de datos y usuarios                                |
+|           | OBJ_01 | OBJ_02 | OBJ_03 | OBJ_04 | OBJ_05 | OBJ_06 | OBJ_07 |
+|-----------|--------|--------|--------|--------|--------|--------|--------|
+| RI-01     |   •    |        |        |        |        |        |        |
+| RI-02     |        |   •    |        |        |        |        |        |
+| RF-01     |   •    |        |   •    |        |        |        |        |
+| RF-02     |        |   •    |        |        |   •    |        |        |
+| RNF-01    |   •    |        |        |   •    |        |   •    |        |
+| RNF-02    |        |        |   •    |        |        |        |   •    |
+| RNF-03    |        |   •    |        |        |        |   •    |        |
+| RNF-04    |        |        |   •    |        |   •    |        |        |
+| RNF-05    |        |        |        |   •    |        |        |   •    |
+| RNF-06    |        |        |   •    |        |        |        |   •    |
