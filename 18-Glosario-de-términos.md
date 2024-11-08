@@ -1,22 +1,21 @@
-- **Administrador**: Usuario encargado de supervisar y gestionar la plataforma, incluyendo la certificación de proyectos y la administración de usuarios y contenido.
 
-- **Autenticidad**: Calidad de un proyecto que asegura que es original y no contiene plagio. Esto es garantizado mediante un proceso de certificación.
+### Glosario de Términos
 
-- **Certificación**: Proceso de validación que asegura que un proyecto cumple con los estándares de autenticidad y es libre de plagio antes de ser publicado en la plataforma.
+| **Término**               | **Definición** |
+|---------------------------|----------------|
 
-- **Comprador (Empresa)**: Usuario que representa a una empresa registrada en la plataforma con el fin de buscar y adquirir proyectos de profesionistas.
+| **Profesional**           | Usuario de la plataforma que ofrece sus servicios o proyectos y puede subirlos a la plataforma para que las empresas los adquieran. |
+| **Empresa**               | Usuario de la plataforma que busca proyectos o servicios ofrecidos por profesionales para satisfacer sus necesidades empresariales. |
+| **Validación de Identidad** | Proceso que permite verificar la identidad de los usuarios en la plataforma mediante blockchain, garantizando confiabilidad y seguridad en las interacciones. |
+| **Contrato Inteligente**   | Programa informático almacenado en la blockchain que ejecuta automáticamente los términos de un acuerdo cuando se cumplen las condiciones preestablecidas. |
+| **Criptomoneda**           | Moneda digital utilizada en la plataforma para realizar pagos y transacciones, asegurada mediante técnicas criptográficas. |
+| **Token**                  | Unidad digital específica de la plataforma que puede ser utilizada como medio de pago o recompensa dentro del sistema. |
+| **Transacción**            | Registro de una operación realizada en la plataforma, como la compra de un proyecto o la ejecución de un contrato inteligente, la cual es verificada en la blockchain. |
+| **Verificación de Transacciones** | Proceso mediante el cual las transacciones realizadas en la plataforma se registran y verifican en la blockchain para asegurar su validez. |
+| **Blockchain**            | Tecnología de registro distribuido que almacena información de forma segura, transparente e inmutable, utilizada para asegurar la autenticidad y trazabilidad de transacciones. |
+| **Subir Proyecto**         | Acción realizada por el profesional para publicar un proyecto en la plataforma, haciéndolo visible para empresas interesadas. |
+| **Comprar Proyecto**       | Proceso mediante el cual una empresa adquiere un proyecto publicado por un profesional, iniciando la ejecución de un contrato inteligente. |
+| **Plataforma Descentralizada** | Entorno digital que permite la interacción directa entre profesionales y empresas, eliminando la necesidad de intermediarios mediante el uso de blockchain. |
+| **Billetera Digital**      | Aplicación o dispositivo utilizado para almacenar y gestionar criptomonedas y tokens, necesaria para autenticación en blockchain. |
 
-- **Proyecto**: Documento, desarrollo o creación realizada por un vendedor (profesionista) y que está disponible para compra en la plataforma. 
-
-- **Profesionista (Vendedor)**: Usuario que ofrece sus proyectos a la venta en la plataforma. También se le conoce como "vendedor".
-
-- **Plataforma**: Sistema en línea que permite la interacción entre vendedores (profesionistas) y compradores (empresas) para la compraventa de proyectos certificados.
-
-- **Registro**: Proceso de creación de una cuenta en la plataforma, necesario tanto para vendedores como para compradores, con el fin de acceder a las funcionalidades del sistema.
-
-- **Transacción**: Operación de compra o venta realizada en la plataforma entre un vendedor (profesionista) y un comprador (empresa).
-
-- **Usuario**: Persona registrada en la plataforma, ya sea como vendedor, comprador o administrador.
-
-- **Validación**: Proceso por el cual un proyecto es revisado y aprobado por el administrador para garantizar que cumple con los criterios de la plataforma.
 
