@@ -5,7 +5,7 @@
 |----------------------------|-----------------|
 | **Identificador y Nombre** | CU–001 Registro y Autenticación en Blockchain |
 | **Versión**                | 1.0 (08/11/2024) |
-| **Autores**                | [Nombre del autor] |
+| **Autores**                | Edgar Axel Sandoval Hernandez |
 | **Fuentes**                | Documentación del proyecto |
 | **Objetivos asociados**    | OBJ–01 Asegurar identidad y confiabilidad |
 | **Requisitos asociados**   | RF–001 Registro y autenticación en Blockchain |
@@ -22,7 +22,7 @@
 |----------------------------|-----------------|
 | **Identificador y Nombre** | CU–002 Publicación de Proyectos y Servicios |
 | **Versión**                | 1.0 (08/11/2024) |
-| **Autores**                | [Nombre del autor] |
+| **Autores**                | Edgar Axel Sandoval Hernandez |
 | **Fuentes**                | Documentación del proyecto |
 | **Objetivos asociados**    | OBJ–02 Facilitar la publicación de proyectos |
 | **Requisitos asociados**   | RF–002 Publicación de proyectos y servicios |
