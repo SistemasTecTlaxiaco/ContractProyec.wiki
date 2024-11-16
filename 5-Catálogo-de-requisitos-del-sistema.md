@@ -179,8 +179,10 @@
 ![image](https://github.com/user-attachments/assets/862c8dfc-ad82-4040-b3b0-7687ad40b4c9)
 
  #### 5.2.2 Definición de actores
+![Gestion del proyecto](https://github.com/user-attachments/assets/fbfa0cd5-740b-4885-a774-9277ba6b0d8c)
 
-
+![proyect1](https://github.com/user-attachments/assets/631020d5-f9fe-4599-bfa7-15b9488e5de9)
+ #### 5.2.2 Definición de actores
 | **ACT-01** | Empresa |
 | --- | --- |
 | **Versión** | 1.0 (07/11/2024) |
