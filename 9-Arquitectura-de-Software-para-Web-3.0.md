@@ -37,7 +37,7 @@ Los objetivos del diseño de la plataforma incluyen:
 
 3. DIAGRAMA DE CLASES
 ![Captura de pantalla 2024-11-26 182021](https://github.com/user-attachments/assets/f28b7416-3b53-4e8c-90be-0191866c229b)
-![Captura de pantalla 2024-11-26 181959](https://github.com/user-attachments/assets/d32f9286-bd40-4aaa-8584-91943130f07b)
+![Captura de pantalla 2024-11-26 181959](https://github.com/user-attachments/assets/591ce214-8a9e-4cc0-9ec7-e3ec5077365c)
 
 4. DIAGRAMA DE SECUENCIA
 
