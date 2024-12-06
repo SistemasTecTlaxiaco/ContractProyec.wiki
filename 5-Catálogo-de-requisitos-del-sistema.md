@@ -177,8 +177,10 @@
 
  #### 5.2.1 Diagramas de casos de uso
 
+![Relaciones entre casos de uso](https://github.com/user-attachments/assets/b6ef0392-3bc5-419d-b1b2-33af01e7c11e)
+![Organización de casos de uso](https://github.com/user-attachments/assets/23540a55-5c98-4c8d-95b6-0a8a51f5238c)
 ![Gestion del proyecto](https://github.com/user-attachments/assets/fbfa0cd5-740b-4885-a774-9277ba6b0d8c)
-![proyect1](https://github.com/user-attachments/assets/631020d5-f9fe-4599-bfa7-15b9488e5de9)
+
 
  #### 5.2.2 Definición de actores
 | **ACT-01** | Empresa |
