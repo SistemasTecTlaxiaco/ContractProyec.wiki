@@ -40,6 +40,7 @@ Los objetivos del diseño de la plataforma incluyen:
 ![Captura de pantalla 2024-11-26 182021](https://github.com/user-attachments/assets/f28b7416-3b53-4e8c-90be-0191866c229b)
 
 4. DIAGRAMA DE SECUENCIA
+
 ![Diagrama secuencia drawio 2](https://github.com/user-attachments/assets/e7051cfe-2963-4aca-b088-0fdd62d09397)
 
 5. DIAGRAMA DE COMPONENTES
