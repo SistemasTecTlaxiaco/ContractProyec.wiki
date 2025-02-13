@@ -21,7 +21,7 @@
 
 | **RI-02** | Almacenamiento de proyectos y servicios publicados |
 | --- | --- |
-| **Versión** | 1.0 (07/11/2024) |
+| **Versión** | 1.0 (07/02/2025) |
 | **Autores** | • Nancy Olivera Santiago  (Departamento de Desarrollo) |
 | **Fuentes** | • Documentación interna de la plataforma |
 | **Objetivos asociados** | OBJ-02: Transparencia en la oferta de servicios y proyectos |
@@ -39,7 +39,7 @@
 
 | **RI-03** | Almacenamiento de transacciones y pagos |
 | --- | --- |
-| **Versión** | 1.0 (07/11/2024) |
+| **Versión** | 1.0 (07/02/2025) |
 | **Autores** | • Kevin Andrew Osorio Aparicio (Departamento de Finanzas) |
 | **Fuentes** | • Manual de auditoría financiera (Plataforma Blockchain) |
 | **Objetivos asociados** | OBJ-03: Seguridad y transparencia en las transacciones |
@@ -58,7 +58,7 @@
 
 | **RF-01** | Registro y autenticación en Blockchain |
 | --- | --- |
-| **Versión** | v1.0 (2024-11-07) |
+| **Versión** | v1.0 (2025-02-07) |
 | **Autores** | Equipo de desarrollo Blockchain |
 | **Fuentes** | Documentación de seguridad en blockchain |
 | **Objetivos asociados** | OBJ-1 <Asegurar la identidad y confiabilidad de los participantes> |
@@ -88,7 +88,7 @@
 
 | **RF-02** | Publicación de proyectos y servicios |
 | --- | --- |
-| **Versión** | v1.0 (2024-11-07) |
+| **Versión** | v1.0 (2025-02-07) |
 | **Autores** | Equipo de desarrollo de plataforma |
 | **Fuentes** | Documentación de especificaciones de la plataforma |
 | **Objetivos asociados** | OBJ-2 <Permitir a los profesionales ofrecer servicios de manera transparente> |
