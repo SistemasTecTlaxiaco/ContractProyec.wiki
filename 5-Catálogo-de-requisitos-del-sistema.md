@@ -197,7 +197,7 @@
 | **ACT-02** | Profesional |
 | --- | --- |
 | **Versión** | 1.0 (07/11/2024) |
-| **Autores** | • Edgar Axel Sandoval Hernández (Departamento de Análisis) |
+| **Autores** | • Kevin Andrew Osorio Aparicio (Departamento de Análisis) |
 | **Fuentes** | • Requisitos de usuarios (Plataforma Blockchain) |
 | **Descripción** | Este actor representa a un profesional que ofrece sus servicios o proyectos a las empresas. |
 | **Comentarios** | Los profesionales pueden publicar sus servicios, negociar contratos y recibir pagos mediante contratos inteligentes. |
@@ -220,7 +220,7 @@
 |----------------------------|-----------------|
 | **Identificador y Nombre** | CU–001 Subir Proyecto |
 | **Versión**                | 1.0 (30/10/2024) |
-| **Autores**                | Edgar Axel Sandoval Hernandez |
+| **Autores**                | Kevin Andrew Osorio Aparicio |
 | **Fuentes**                | Documentación del proyecto |
 | **Objetivos asociados**    | OBJ–01 Permitir la publicación de proyectos por los profesionales |
 | **Requisitos asociados**   | RF–001 Alta proyecto |
