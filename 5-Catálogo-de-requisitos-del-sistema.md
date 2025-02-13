@@ -40,7 +40,7 @@
 | **RI-03** | Almacenamiento de transacciones y pagos |
 | --- | --- |
 | **Versión** | 1.0 (07/11/2024) |
-| **Autores** | • Edgar Axel Sandoval Hernandez (Departamento de Finanzas) |
+| **Autores** | • Kevin Andrew Osorio Aparicio (Departamento de Finanzas) |
 | **Fuentes** | • Manual de auditoría financiera (Plataforma Blockchain) |
 | **Objetivos asociados** | OBJ-03: Seguridad y transparencia en las transacciones |
 | **Requisitos asociados** | RF-05: Gestión de pagos y transacciones seguras |
