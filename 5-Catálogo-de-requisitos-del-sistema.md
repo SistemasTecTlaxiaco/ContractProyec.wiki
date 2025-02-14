@@ -248,7 +248,7 @@
 
 ---
 
-### CU–03: Verificación de Identidad (Web 3.0)
+### CU–03: Verificación de Identidad 
 
 | **Campo**                  | **Descripción** |
 |----------------------------|-----------------|
