@@ -214,41 +214,90 @@
 
  #### 5.2.3 Casos de uso del sistema
 
-###  RFC–001: Alta Proyecto
+### CU–01: Alta Proyecto
 
 | **Campo**                  | **Descripción** |
 |----------------------------|-----------------|
 | **Identificador y Nombre** | CU–001 Subir Proyecto |
-| **Versión**                | 1.0 (30/10/2024) |
+| **Versión**                | 2.0 (30/10/2024) |
 | **Autores**                | Kevin Andrew Osorio Aparicio |
-| **Fuentes**                | Documentación del proyecto |
-| **Objetivos asociados**    | OBJ–01 Permitir la publicación de proyectos por los profesionales |
-| **Requisitos asociados**   | RF–001 Alta proyecto |
-| **Descripción**            | Proceso mediante el cual el profesional sube un proyecto a la plataforma. |
-| **Precondición**           | El profesional debe haber validado su identidad. |
-| **Secuencia**              | 1. Profesional accede a la opción de subir proyecto. <br> 2. Completa los detalles del proyecto. <br> 3. La plataforma guarda el proyecto. |
-| **Postcondición**          | El proyecto queda visible para las empresas en la plataforma. |
+| **Fuentes**                | Documentación del proyecto, Web 3.0 |
+| **Objetivos asociados**    | OBJ–01 Permitir la publicación de proyectos por los profesionales en la blockchain |
+| **Requisitos asociados**   | RF–001 Alta proyecto mediante NFT |
+| **Descripción**            | Proceso mediante el cual el profesional sube un proyecto a la plataforma, convirtiéndolo en un NFT (Token No Fungible) para garantizar su autenticidad y propiedad. |
+| **Precondición**           | El profesional debe tener una wallet digital y haber validado su identidad mediante KYC (Know Your Customer). |
+| **Secuencia**              | 1. Profesional accede a la opción de subir proyecto. <br> 2. Completa los detalles del proyecto y lo tokeniza como NFT. <br> 3. La plataforma guarda el proyecto en la blockchain. <br> 4. El NFT es emitido y asociado a la wallet del profesional. |
+| **Postcondición**          | El proyecto queda visible para las empresas en la plataforma y su propiedad está registrada en la blockchain. |
 
 ---
 
-
-### RFC–002: Comprar Proyecto
+### CU–02: Comprar Proyecto 
 
 | **Campo**                  | **Descripción** |
 |----------------------------|-----------------|
 | **Identificador y Nombre** | CU–003 Comprar Proyecto |
-| **Versión**                | 1.0 (30/10/2024) |
+| **Versión**                | 2.0 (30/10/2024) |
 | **Autores**                | Santiago Victoria Evelyn  |
-| **Fuentes**                | Documentación del proyecto |
-| **Objetivos asociados**    | OBJ–03 Permitir la compra de proyectos publicados |
-| **Requisitos asociados**   | RF–003 Compra de proyecto mediante contrato inteligente |
-| **Descripción**            | La empresa selecciona y compra un proyecto usando contratos inteligentes. |
-| **Precondición**           | La empresa debe estar validada y haber revisado proyectos. |
-| **Secuencia**              | 1. Empresa selecciona proyecto. <br> 2. Confirma y activa el contrato inteligente. |
-| **Postcondición**          | El proyecto es adquirido y el contrato se ejecuta. |
+| **Fuentes**                | Documentación del proyecto, Web 3.0 |
+| **Objetivos asociados**    | OBJ–03 Permitir la compra de proyectos publicados mediante contratos inteligentes y criptomonedas |
+| **Requisitos asociados**   | RF–003 Compra de proyecto mediante contrato inteligente y tokens |
+| **Descripción**            | La empresa selecciona y compra un proyecto usando contratos inteligentes y pagando con tokens o criptomonedas. La propiedad del NFT se transfiere automáticamente a la wallet de la empresa. |
+| **Precondición**           | La empresa debe tener una wallet digital con fondos suficientes y haber validado su identidad mediante KYC. |
+| **Secuencia**              | 1. Empresa selecciona proyecto. <br> 2. Confirma la compra y activa el contrato inteligente. <br> 3. El pago se realiza en tokens o criptomonedas. <br> 4. El NFT del proyecto se transfiere a la wallet de la empresa. |
+| **Postcondición**          | El proyecto es adquirido, el contrato se ejecuta y la propiedad del NFT se transfiere a la empresa. |
 
 ---
 
+### CU–03: Verificación de Identidad (Web 3.0)
+
+| **Campo**                  | **Descripción** |
+|----------------------------|-----------------|
+| **Identificador y Nombre** | CU–004 Verificación de Identidad |
+| **Versión**                | 2.0 (30/10/2024) |
+| **Autores**                | Kevin Andrew Osorio Aparicio |
+| **Fuentes**                | Documentación del proyecto, Web 3.0 |
+| **Objetivos asociados**    | OBJ–04 Garantizar la autenticidad de profesionales y empresas mediante blockchain |
+| **Requisitos asociados**   | RF–004 Verificación de identidad mediante KYC y blockchain |
+| **Descripción**            | Proceso mediante el cual profesionales y empresas verifican su identidad utilizando KYC y registrando su información en la blockchain para garantizar transparencia y seguridad. |
+| **Precondición**           | El usuario (profesional o empresa) debe tener una wallet digital y proporcionar documentación válida. |
+| **Secuencia**              | 1. Usuario accede a la opción de verificación de identidad. <br> 2. Sube documentación requerida (KYC). <br> 3. La plataforma valida la información y la registra en la blockchain. <br> 4. Se emite un token de verificación asociado a la wallet del usuario. |
+| **Postcondición**          | El usuario queda verificado y puede acceder a funcionalidades avanzadas de la plataforma. |
+
+---
+
+### CU–04: Recompensas y Reputación
+
+| **Campo**                  | **Descripción** |
+|----------------------------|-----------------|
+| **Identificador y Nombre** | CU–005 Recompensas y Reputación |
+| **Versión**                | 2.0 (30/10/2024) |
+| **Autores**                | Kevin Andrew Osorio Aparicio |
+| **Fuentes**                | Documentación del proyecto, Web 3.0 |
+| **Objetivos asociados**    | OBJ–05 Incentivar la participación y calidad de proyectos mediante tokens y reputación en blockchain |
+| **Requisitos asociados**   | RF–005 Sistema de recompensas y reputación basado en tokens |
+| **Descripción**            | Los profesionales y empresas reciben tokens como recompensa por actividades en la plataforma (subir proyectos, comprar, reseñas positivas). La reputación se registra en la blockchain. |
+| **Precondición**           | El usuario debe estar verificado y tener una wallet digital. |
+| **Secuencia**              | 1. Usuario realiza una acción (subir proyecto, comprar, reseñar). <br> 2. La plataforma valida la acción y emite tokens de recompensa. <br> 3. La reputación del usuario se actualiza en la blockchain. |
+| **Postcondición**          | El usuario recibe tokens y su reputación queda registrada en la blockchain. |
+
+---
+
+### CU–05: Gestión de Contratos Inteligentes 
+
+| **Campo**                  | **Descripción** |
+|----------------------------|-----------------|
+| **Identificador y Nombre** | CU–006 Gestión de Contratos Inteligentes |
+| **Versión**                | 2.0 (30/10/2024) |
+| **Autores**                | Santiago Victoria Evelyn |
+| **Fuentes**                | Documentación del proyecto, Web 3.0 |
+| **Objetivos asociados**    | OBJ–06 Automatizar transacciones y acuerdos mediante contratos inteligentes |
+| **Requisitos asociados**   | RF–006 Implementación de contratos inteligentes |
+| **Descripción**            | La plataforma utiliza contratos inteligentes para gestionar transacciones, acuerdos y pagos entre profesionales y empresas de manera automatizada y segura. |
+| **Precondición**           | Las partes involucradas deben tener wallets digitales y estar verificadas. |
+| **Secuencia**              | 1. Las partes acuerdan términos y condiciones. <br> 2. Se crea un contrato inteligente en la blockchain. <br> 3. El contrato se ejecuta automáticamente al cumplirse las condiciones. |
+| **Postcondición**          | La transacción se completa y se registra en la blockchain. |
+
+---
 
 ### 5.3 Requisitos No Funcionales
 
